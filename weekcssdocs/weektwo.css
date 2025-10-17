@@ -1,0 +1,112 @@
+.maintext ol {
+    text-align: left;
+    margin-left: 270px;
+
+}
+
+
+.maintext p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+    padding: 26px 0px 10px 0px;
+}
+.csslearning h3{
+    padding: 26px 0px;
+}
+.csslearning h3{
+    padding: 26px 0px;
+}
+.inheritance{
+    background-color: black;
+    color: white;
+    display: inline-block;
+    padding:4px 4px;
+    border:1px solid grey
+}
+strong{
+    border: inherit;
+}
+.namedcolors{
+    width:200px;
+    height: 200px;
+    /*rgb values*/
+    background-color:aquamarine;
+    margin:0 auto
+}
+.hsl{
+    width:200px;
+    height: 200px;
+    /* remove degree character from the hsl function */
+    background-color: hsl(400, 26%, 50%);
+    margin:0 auto
+}
+/* Can use HLSA as well for semi transparent 4th value */
+.hsla{
+    width:200px;
+    height: 200px;
+    /* remove degree character from the hsl function */
+    background-color: hsl(400, 26%, 50%,.26);
+    margin:0 auto
+}
+.box{
+    width:200px;
+    height: 200px;
+    /*rgb values*/
+    background-color: rgb(26, 34, 82);
+    margin:0 auto
+    
+}
+.boxa{
+    /* use rgba for transparency */
+    width:200px;
+    height: 200px;
+    background-color: rgba(26,30,70,.3);
+    margin:0 auto
+
+
+}
+ol li{
+    margin-top: 26px;
+}
+.gradient1{
+    width:200px;
+    height: 200px;
+    background: linear-gradient(navy, grey);
+    margin:0 auto
+}
+.gradient2{
+    width:200px;
+    height: 200px;
+    background: linear-gradient(rgba(188, 97, 204, 0.876), rgba(168, 101, 29,.7));
+    margin:0 auto
+}
+.toright{
+    width:200px;
+    height: 200px;
+    background: linear-gradient(to right, rgba(188, 97, 204, 0.876), rgba(236, 225, 74, 0.7));
+    margin:0 auto
+}
+.degrees{
+    width:200px;
+    height: 200px;
+    background: linear-gradient(45deg, rgba(1, 52, 20, 0.876), rgba(108, 197, 109, 0.7) 60%,tomato);
+    /* specify how much percent is taken up with the % argument */
+    margin:0 auto
+}
+.radialgradient{
+    background: radial-gradient(circle,white, darkgreen);
+    width:600px;
+    height: 200px;
+    /* specify how much percent is taken up with the % argument */
+    margin:0 auto
+}
+.radialposition{
+    background: radial-gradient(circle at bottom right,white, darkgreen);
+    width:600px;
+    height: 200px;
+    /* specify how much percent is taken up with the % argument */
+    margin:0 auto
+}
+p a{
+    color:white
+}

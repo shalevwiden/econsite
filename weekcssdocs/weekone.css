@@ -1,0 +1,120 @@
+
+/* Psuedo Class selectors */
+article :first-child{
+    font-size: 150%;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+article :first-of-type{
+    color: lightblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+article :last-child{
+    font-weight: bold;
+    color: white;
+}
+div {
+display: block;
+
+}
+ul li:nth-child(odd){
+    color: lightcoral;
+    font-weight: bold;
+
+}
+ul li:nth-child(3n){
+    color: rgb(37, 213, 178);
+    font-weight: bold;
+
+}
+/* div name is nth testing*/
+.nthtesting p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+
+.linkvisited a:visited{
+    color: #bf5700;
+    font-size: 150%;
+}
+/* add a focus for tab key */
+.linkvisited a:hover, .linkvisited a:focus{
+    color: deepskyblue;
+}
+div a:visited, a:link{
+    color: white;
+}
+.linkvisited p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+/*Element Selectors*/
+.elementselectors p {
+    margin: 0 auto;
+    max-width: calc(100% - 80px); /* Leaves 20px on left & right */
+    padding:10px 0px
+}
+.elementselectors p::first-letter{
+    font-weight: bold;
+    font-size: 150%;
+}
+/*change highlight color*/
+.elementselectors span::selection{
+    background-color: pink;
+}
+/* Or apply it to any element - ::selection*/
+
+.elementselectors #dot::before{
+    content: '...';
+}
+
+/*selector specificity section*/
+.csslearning h1{
+    color: dodgerblue;
+}
+ #top{
+    text-align: right;
+    margin-right: 40vw;
+ }
+ #middle{
+    text-align: right;
+    margin-right: 18vw;
+
+ }
+ #bottom{
+    text-align: right;
+    margin-right: 6vw;
+
+ }
+ .redhighlight{
+    background-color: #c92833;
+    padding: 1px 10px
+ }
+
+
+
+
+
+
+
+
+
+
+/* Doc styling */
+.maintext ol{
+    text-align: left;
+    margin-left: 270px;
+
+}
+.maintext p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+    padding: 26px 0px 10px 0px;
+}
+.csslearning h3{
+    padding: 26px 0px;
+}
+#green{
+    background-color: #38d762;
+}
